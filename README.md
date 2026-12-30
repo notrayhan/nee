@@ -2,7 +2,7 @@
 
 Open-source desktop companion for AI coding workflows, built with Tauri v2, Rust, and vanilla TypeScript on HTML5 Canvas.
 
-Inspired by [MihCWats/cursor-paws](https://github.com/MihCWats/cursor-paws), `desktop-pet` perches in a corner of your screen, watches your OpenCode sessions, and gives you a floating bubble for quick prompts and clipboard actions.
+`desktop-pet` perches in a corner of your screen, watches your OpenCode sessions, and gives you a floating bubble for quick prompts and clipboard actions.
 
 ## Features (v1)
 
@@ -49,3 +49,6 @@ npm run tauri build
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+---
+AI assistance was used during development of this project.
