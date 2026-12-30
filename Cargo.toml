@@ -1,0 +1,4 @@
+[workspace]
+resolver = "2"
+members = ["crates/pet-core"]
+exclude = ["src-tauri"]
